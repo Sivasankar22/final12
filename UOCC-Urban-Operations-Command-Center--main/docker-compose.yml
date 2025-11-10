@@ -29,7 +29,7 @@ services:
     container_name: gateway-service
     command: ["java", "-jar", "gateway-service.jar"]
     ports:
-      - "8080:8080"
+      - "8080:8081"
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/urbanops
@@ -69,7 +69,7 @@ services:
     container_name: traffic-service
     command: ["java", "-jar", "traffic-service.jar"]
     ports:
-      - "8082:8082"
+      - "8082:8092"
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/urbanops
@@ -89,7 +89,7 @@ services:
     container_name: cctv-service
     command: ["java", "-jar", "cctv-service.jar"]
     ports:
-      - "8083:8083"
+      - "8083:8094"
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/urbanops
@@ -109,7 +109,7 @@ services:
     container_name: power-service
     command: ["java", "-jar", "power-service.jar"]
     ports:
-      - "8084:8084"
+      - "8084:8093"
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/urbanops
@@ -129,7 +129,7 @@ services:
     container_name: alert-service
     command: ["java", "-jar", "alert-service.jar"]
     ports:
-      - "8085:8085"
+      - "8085:8091"
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/urbanops
